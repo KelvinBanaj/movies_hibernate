@@ -49,10 +49,10 @@ public class Main {
 //        System.out.println(movieRepository.findByTitle("beee"));
 //        System.out.println(movieRepository.findByTitle("be"));
 
-        Scanner scanner = new Scanner (System.in);
-        GenreService genreService = new GenreService(genreRepository, scanner);
-        Genre genre = genreService.update();
-        System.out.println(genre);
+//        Scanner scanner = new Scanner (System.in);
+//        GenreService genreService = new GenreService(genreRepository, scanner);
+//        Genre genre = genreService.update();
+//        System.out.println(genre);
 
     }
 }
